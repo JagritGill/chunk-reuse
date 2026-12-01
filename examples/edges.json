@@ -1,0 +1,9 @@
+{
+  "shape": [5, 5], "item_bytes": 2,
+  "layouts": [{"id": "padded", "chunks": [4, 4]}],
+  "queries": [
+    {"id": "corner", "rows": [4, 5], "cols": [4, 5]},
+    {"id": "again", "rows": [4, 5], "cols": [4, 5]},
+    {"id": "empty", "rows": [5, 5], "cols": [0, 5]}
+  ]
+}

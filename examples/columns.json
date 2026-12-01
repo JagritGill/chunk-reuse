@@ -1,0 +1,14 @@
+{
+  "shape": [8, 8],
+  "item_bytes": 1,
+  "layouts": [
+    {"id": "square", "chunks": [4, 4]},
+    {"id": "columns", "chunks": [8, 2]}
+  ],
+  "queries": [
+    {"id": "c0", "rows": [0, 8], "cols": [0, 1]},
+    {"id": "c1", "rows": [0, 8], "cols": [1, 2]},
+    {"id": "c2", "rows": [0, 8], "cols": [2, 3]},
+    {"id": "c3", "rows": [0, 8], "cols": [3, 4]}
+  ]
+}
